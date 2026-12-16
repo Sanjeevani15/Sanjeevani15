@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-labelledby="t d">
+  <title id="t">GitHub stats, loading</title>
+  <desc id="d">The robot that counts these stats has not run yet. It fills this card in on its first run.</desc>
+  <style>
+@keyframes dots { 0%,24% { opacity:0 } 25%,100% { opacity:1 } }
+.d1 { animation: dots 1.6s infinite; } .d2 { animation: dots 1.6s .4s infinite both; } .d3 { animation: dots 1.6s .8s infinite both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="998" height="198" rx="16" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="40" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b949e">$ gh stats --honest</text>
+  <text x="40" y="110" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#e6edf3">the robot is counting<tspan class="d1">.</tspan><tspan class="d2">.</tspan><tspan class="d3">.</tspan></text>
+  <text x="40" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">numbers show up after the first scheduled run. no numbers were made up in the meantime.</text>
+</svg>

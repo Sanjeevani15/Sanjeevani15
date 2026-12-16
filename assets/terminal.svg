@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 345" width="1000" height="345" role="img" aria-labelledby="t d">
+  <title id="t">A typical pair-programming session with AI</title>
+  <desc id="d">The AI writes a debounce that never clears its timer and says it is 100% confident. Five keystrokes cause five API calls. Sanjeevani fixes it by hand with clearTimeout, and the AI replies that this is exactly what it meant.</desc>
+  <style>
+@keyframes blink { 0%,49% { opacity:1 } 50%,100% { opacity:0 } } .blink { animation: blink 1s infinite; }
+@keyframes l0 { 0%,2.50% { opacity:0 } 2.70%,94% { opacity:1 } 97%,100% { opacity:0 } }
+.l0 { animation: l0 24.0s infinite; }
+@keyframes c0 { 0%,2.50% { transform: translateX(0) } 9.58%,100% { transform: translateX(363px) } }
+.c0 { animation: c0 24.0s infinite; animation-timing-function: steps(43, end); transform: translateX(363px); }
+@keyframes l1 { 0%,12.50% { opacity:0 } 12.70%,94% { opacity:1 } 97%,100% { opacity:0 } }
+.l1 { animation: l1 24.0s infinite; }
+@keyframes l2 { 0%,17.08% { opacity:0 } 17.28%,94% { opacity:1 } 97%,100% { opacity:0 } }
+.l2 { animation: l2 24.0s infinite; }
+@keyframes l3 { 0%,20.83% { opacity:0 } 21.03%,94% { opacity:1 } 97%,100% { opacity:0 } }
+.l3 { animation: l3 24.0s infinite; }
+@keyframes l4 { 0%,25.42% { opacity:0 } 25.62%,94% { opacity:1 } 97%,100% { opacity:0 } }
+.l4 { animation: l4 24.0s infinite; }
+@keyframes c4 { 0%,25.42% { transform: translateX(0) } 31.42%,100% { transform: translateX(271px) } }
+.c4 { animation: c4 24.0s infinite; animation-timing-function: steps(32, end); transform: translateX(271px); }
+@keyframes l5 { 0%,34.33% { opacity:0 } 34.53%,94% { opacity:1 } 97%,100% { opacity:0 } }
+.l5 { animation: l5 24.0s infinite; }
+@keyframes l6 { 0%,38.08% { opacity:0 } 38.28%,94% { opacity:1 } 97%,100% { opacity:0 } }
+.l6 { animation: l6 24.0s infinite; }
+@keyframes c6 { 0%,38.08% { transform: translateX(0) } 40.52%,100% { transform: translateX(111px) } }
+.c6 { animation: c6 24.0s infinite; animation-timing-function: steps(13, end); transform: translateX(111px); }
+@keyframes l7 { 0%,43.44% { opacity:0 } 43.64%,94% { opacity:1 } 97%,100% { opacity:0 } }
+.l7 { animation: l7 24.0s infinite; }
+@keyframes l8 { 0%,47.19% { opacity:0 } 47.39%,94% { opacity:1 } 97%,100% { opacity:0 } }
+.l8 { animation: l8 24.0s infinite; }
+@keyframes l9 { 0%,50.94% { opacity:0 } 51.14%,94% { opacity:1 } 97%,100% { opacity:0 } }
+.l9 { animation: l9 24.0s infinite; }
+@keyframes l10 { 0%,55.52% { opacity:0 } 55.72%,94% { opacity:1 } 97%,100% { opacity:0 } }
+.l10 { animation: l10 24.0s infinite; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="998" height="343" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <path d="M1 15 a14 14 0 0 1 14 -14 H985 a14 14 0 0 1 14 14 V38 H1 Z" fill="#1f242c"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+  <text x="500" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8b949e">pair-programming-with-ai.session  (based on a true story, many times)</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+  <g class="l0"><text x="26" y="70" fill="#7ee787" textLength="176" lengthAdjust="spacingAndGlyphs">sanjeevani@laptop ~ $</text><text x="211" y="70" fill="#e6edf3" textLength="361" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ai "write me a debounce for the search box"</text><g class="c0"><rect x="210" y="56" width="375" height="25" fill="#161b22" opacity="1"/><rect class="blink" x="211" y="57" width="8" height="17" fill="#3ee6e6" opacity=".9"/></g></g>
+<g class="l1"><text x="26" y="95" fill="#ff4fa3" xml:space="preserve">AI › Sure! Here is a perfect, production-ready debounce:</text></g>
+<g class="l2"><text x="26" y="120" fill="#ffd166" xml:space="preserve">     const debounce = (fn, ms) =&gt; (...a) =&gt; setTimeout(() =&gt; fn(...a), ms);</text></g>
+<g class="l3"><text x="26" y="145" fill="#ff4fa3" xml:space="preserve">AI › I am 100% confident this is correct.</text></g>
+<g class="l4"><text x="26" y="170" fill="#7ee787" textLength="176" lengthAdjust="spacingAndGlyphs">sanjeevani@laptop ~ $</text><text x="211" y="170" fill="#e6edf3" textLength="269" lengthAdjust="spacingAndGlyphs" xml:space="preserve">type "hello" into the search box</text><g class="c4"><rect x="210" y="156" width="283" height="25" fill="#161b22" opacity="1"/><rect class="blink" x="211" y="157" width="8" height="17" fill="#3ee6e6" opacity=".9"/></g></g>
+<g class="l5"><text x="26" y="195" fill="#ff7b72" xml:space="preserve">✗ 5 keystrokes, 5 API calls. Nothing ever gets cancelled.</text></g>
+<g class="l6"><text x="26" y="220" fill="#7ee787" textLength="176" lengthAdjust="spacingAndGlyphs">sanjeevani@laptop ~ $</text><text x="211" y="220" fill="#e6edf3" textLength="109" lengthAdjust="spacingAndGlyphs" xml:space="preserve">fix --by-hand</text><g class="c6"><rect x="210" y="206" width="123" height="25" fill="#161b22" opacity="1"/><rect class="blink" x="211" y="207" width="8" height="17" fill="#3ee6e6" opacity=".9"/></g></g>
+<g class="l7"><text x="26" y="245" fill="#7ee787" xml:space="preserve">     let t; const debounce = (fn, ms) =&gt; (...a) =&gt; { clearTimeout(t); t = setTimeout(() =&gt; fn(...a), ms); };</text></g>
+<g class="l8"><text x="26" y="270" fill="#7ee787" xml:space="preserve">✓ 5 keystrokes, 1 API call. Search box saved. Coffee level: critical.</text></g>
+<g class="l9"><text x="26" y="295" fill="#ff4fa3" xml:space="preserve">AI › Great catch! That is exactly what I meant.</text></g>
+<g class="l10"><text x="26" y="320" fill="#7ee787" textLength="176" lengthAdjust="spacingAndGlyphs">sanjeevani@laptop ~ $</text><rect class="blink" x="211" y="307" width="8" height="17" fill="#3ee6e6"/></g>
+  </g>
+</svg>

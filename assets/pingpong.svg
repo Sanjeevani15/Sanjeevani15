@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-labelledby="t d">
+  <title id="t">Table tennis: Sanjeevani 11, Bugs 0</title>
+  <desc id="d">An endless table tennis rally between Sanjeevani and a bug. The scoreboard reads Sanjeevani 11, Bugs 0. The bugs keep appealing and keep losing.</desc>
+  <style>
+@keyframes bx { from { transform: translateX(0); } to { transform: translateX(740px); } }
+@keyframes by { 0% { transform: translateY(0); animation-timing-function: ease-in; } 68% { transform: translateY(52px); animation-timing-function: ease-out; } 100% { transform: translateY(0); } }
+.bx { animation: bx 1.1s infinite alternate linear; transform: translateX(370px); }
+.by { animation: by 1.1s infinite; }
+@keyframes swingL { 0% { transform: rotate(-28deg); } 14%,86% { transform: rotate(4deg); } 100% { transform: rotate(-28deg); } }
+.swL { animation: swingL 2.2s infinite; transform-box: fill-box; transform-origin: 50% 90%; }
+.swR { animation: swingL 2.2s infinite; animation-delay: -1.1s; transform-box: fill-box; transform-origin: 50% 90%; }
+@keyframes zero { 0%,78% { opacity:1 } 79%,90% { opacity:0 } 91%,100% { opacity:1 } }
+@keyframes appeal { 0%,78% { opacity:0 } 79%,90% { opacity:1 } 91%,100% { opacity:0 } }
+.zero { animation: zero 6s infinite; } .appeal { opacity:0; animation: appeal 6s infinite; }
+@keyframes rej { 0%,90% { opacity:0 } 91%,99% { opacity:1 } 100% { opacity:0 } } .rej { opacity:0; animation: rej 6s infinite; }
+@keyframes wob { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
+.wob { animation: wob .5s infinite alternate; transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="998" height="248" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" text-anchor="middle">
+    <rect x="360" y="16" width="280" height="44" rx="8" fill="#161b22" stroke="#30363d"/>
+    <text x="440" y="46" font-size="22" font-weight="700" fill="#e6edf3">ME 11</text>
+    <text x="500" y="46" font-size="22" fill="#8b949e">:</text>
+    <text class="zero" x="560" y="46" font-size="22" font-weight="700" fill="#ff7b72">0 BUGS</text>
+    <text class="appeal" x="560" y="46" font-size="22" font-weight="700" fill="#ffd166">1? BUGS</text>
+    <text class="rej" x="500" y="80" font-size="12" fill="#8b949e">appeal rejected. the ball was out.</text>
+  </g>
+  <!-- table -->
+  <rect x="110" y="178" width="780" height="10" rx="2" fill="#1f6feb"/>
+  <rect x="110" y="178" width="780" height="2" fill="#ffffff" opacity=".7"/>
+  <rect x="497" y="150" width="6" height="30" fill="#8b949e"/>
+  <rect x="150" y="188" width="8" height="42" fill="#30363d"/><rect x="842" y="188" width="8" height="42" fill="#30363d"/>
+  <!-- players -->
+  <g class="swL"><g transform="translate(88 126) scale(1 1)">
+      <rect x="-4" y="20" width="8" height="26" rx="3" fill="#a37b4f"/>
+      <ellipse cx="0" cy="0" rx="17" ry="24" fill="#ff4fa3" stroke="#00000055" stroke-width="2"/></g></g>
+  <g class="swR"><g transform="translate(912 126) scale(-1 1)">
+      <rect x="-4" y="20" width="8" height="26" rx="3" fill="#a37b4f"/>
+      <ellipse cx="0" cy="0" rx="17" ry="24" fill="#ff7b72" stroke="#00000055" stroke-width="2"/></g></g>
+  <text x="88" y="218" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#ff4fa3">me</text>
+  <g class="wob"><g transform="translate(912 214) scale(.5)">
+      <ellipse cx="0" cy="2" rx="12" ry="15" fill="#ff7b72"/><circle cx="0" cy="-15" r="7" fill="#ff7b72"/>
+      <circle cx="-5" cy="-2" r="2.2" fill="#0d1117"/><circle cx="5" cy="7" r="2.2" fill="#0d1117"/></g></g>
+  <!-- ball -->
+  <g class="bx"><g class="by"><circle cx="128" cy="118" r="7" fill="#ffd166"/></g></g>
+  <text x="500" y="238" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">fun fact: I play table tennis. so far the bugs have not won a single point.</text>
+</svg>

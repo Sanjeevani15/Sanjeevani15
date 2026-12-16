@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img" aria-labelledby="t d">
+  <title id="t">Days since AI was confidently wrong: 0</title>
+  <desc id="d">A workplace safety sign. Days since AI was confidently wrong: 0. Last incident: 16 DEC 2026, today, again. A robot resets it every day.</desc>
+  <style>
+@keyframes roll { 0%,62% { transform: translateY(0); } 70%,78% { transform: translateY(-96px); } 79%,100% { transform: translateY(0); } }
+.roll { animation: roll 6s infinite cubic-bezier(.5,0,.3,1); }
+@keyframes flash { 0%,78% { opacity:0 } 79% { opacity:.9 } 88%,100% { opacity:0 } }
+.flash { opacity:0; animation: flash 6s infinite; }
+@keyframes reset { 0%,78% { opacity:0 } 79%,92% { opacity:1 } 96%,100% { opacity:0 } }
+.reset { opacity:0; animation: reset 6s infinite; }
+@keyframes hope { 0%,64% { opacity:0 } 68%,77% { opacity:1 } 78%,100% { opacity:0 } }
+.hope { opacity:0; animation: hope 6s infinite; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <pattern id="hz" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="28" height="28" fill="#ffd166"/><rect width="14" height="28" fill="#111"/></pattern>
+    <clipPath id="win"><rect x="770" y="36" width="160" height="110" rx="10"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="998" height="208" rx="16" fill="url(#hz)"/>
+  <rect x="16" y="16" width="968" height="178" rx="10" fill="#111"/>
+  <g font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-weight="900" fill="#e6edf3">
+    <text x="48" y="78" font-size="38" letter-spacing="1">DAYS SINCE AI WAS</text>
+    <text x="48" y="124" font-size="38" letter-spacing="1" fill="#ffd166">CONFIDENTLY WRONG</text>
+  </g>
+  <rect x="770" y="36" width="160" height="110" rx="10" fill="#1b1b1b" stroke="#333" stroke-width="2"/>
+  <g clip-path="url(#win)"><g class="roll" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-weight="700" font-size="92" text-anchor="middle" fill="#ff7b72">
+    <text x="850" y="124">0</text><text x="850" y="220">1</text></g></g>
+  <rect class="flash" x="770" y="36" width="160" height="110" rx="10" fill="#ff7b72"/>
+  <text class="hope" x="850" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7ee787">a whole day? surely...</text>
+  <text class="reset" x="850" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#ff7b72">nope. reset.</text>
+  <text x="48" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#8b949e">last incident: <tspan fill="#e6edf3">16 DEC 2026</tspan> (today. again.)  ·  record: 0 days</text>
+</svg>
