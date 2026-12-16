@@ -127,7 +127,7 @@ def stats():
     latest = max((r for r in own if r["name"].lower() != USER.lower()),
                  key=lambda r: r.get("pushed_at") or "", default=None)
 
-    nums = [("public repos", len(own), PINK), ("stars earned", stars, YELLOW), ("followers", data["followers"], CYAN)]
+    nums = [("public repos", len(own), PINK), ("stars earned" if stars else "stars. be the first", stars, YELLOW), ("followers", data["followers"], CYAN)]
     cells = "".join(
         f'<text x="{40 + i*150}" y="98" font-family="{SANS}" font-size="44" font-weight="800" fill="{c}">{n}</text>'
         f'<text x="{40 + i*150}" y="124" font-family="{MONO}" font-size="13" fill="{MUTED}">{escape(label)}</text>'
