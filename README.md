@@ -62,11 +62,11 @@ I'm a quick learner who likes working across different domains and poking at new
 ## Fresh off the keyboard
 
 <!-- MEDIUM:START -->
+- [The Claude Code Tricks Senior Developers Don’t Share With Juniors](https://medium.com/the-hotfix/the-claude-code-tricks-senior-developers-dont-share-with-juniors-3f97a6a74c40) <sub>· 18 Dec 2026</sub>
 - [Developers Are Losing Jobs to People Who Can’t Code](https://medium.com/the-hotfix/developers-are-losing-jobs-to-people-who-cant-code-8aff350c34a8) <sub>· 15 Dec 2026</sub>
 - [WebMCP Tutorial: Make Your Website Usable by AI Agents](https://javascript.plainenglish.io/webmcp-tutorial-make-your-website-usable-by-ai-agents-b702bca827e9) <sub>· 01 Dec 2026</sub>
 - [10 Questions to Ask Claude About Your Money Right Now](https://medium.com/the-hotfix/10-questions-to-ask-claude-about-your-money-right-now-5219a3fd855f) <sub>· 07 Nov 2026</sub>
 - [Which AI Coding Subscription Gives You the Most for Your Money?](https://medium.com/@sanjeevanibhandari3/which-ai-coding-subscription-gives-you-the-most-for-your-money-fee8c8e67d22) <sub>· 13 Oct 2026</sub>
-- [Stop Writing Media Queries for Screen Sizes](https://medium.com/the-hotfix/stop-writing-media-queries-for-screen-sizes-ade194b58940) <sub>· 07 Oct 2026</sub>
 <!-- MEDIUM:END -->
 
 <sub>Pulled from my Medium feed a few times a day. No human was harmed in the updating of this list.</sub>
