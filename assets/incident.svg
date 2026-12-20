@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img" aria-labelledby="t d">
   <title id="t">Days since AI was confidently wrong: 0</title>
-  <desc id="d">A workplace safety sign. Days since AI was confidently wrong: 0. Last incident: 20 DEC 2026, today, again. A robot resets it every day.</desc>
+  <desc id="d">A workplace safety sign. Days since AI was confidently wrong: 0. Last incident: 21 DEC 2026, today, again. A robot resets it every day.</desc>
   <style>
 @keyframes roll { 0%,62% { transform: translateY(0); } 70%,78% { transform: translateY(-96px); } 79%,100% { transform: translateY(0); } }
 .roll { animation: roll 6s infinite cubic-bezier(.5,0,.3,1); }
@@ -29,5 +29,5 @@
   <rect class="flash" x="770" y="36" width="160" height="110" rx="10" fill="#ff7b72"/>
   <text class="hope" x="850" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7ee787">a whole day? surely...</text>
   <text class="reset" x="850" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#ff7b72">nope. reset.</text>
-  <text x="48" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#8b949e">last incident: <tspan fill="#e6edf3">20 DEC 2026</tspan> (today. again.)  ·  record: 0 days</text>
+  <text x="48" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#8b949e">last incident: <tspan fill="#e6edf3">21 DEC 2026</tspan> (today. again.)  ·  record: 0 days</text>
 </svg>
