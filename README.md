@@ -62,11 +62,11 @@ I'm a quick learner who likes working across different domains and poking at new
 ## Fresh off the keyboard
 
 <!-- MEDIUM:START -->
+- [Stop Learning React in 2027. Learn This Instead.](https://medium.com/the-hotfix/stop-learning-react-in-2027-learn-this-instead-3211d3d96ba8) <sub>· 24 Dec 2026</sub>
 - [10 FREE AI Tools for Developers Nobody Is Talking About. No Sign-Up, Just Open the Tab.](https://medium.com/the-hotfix/10-free-ai-tools-for-developers-nobody-is-talking-about-no-sign-up-just-open-the-tab-299b31829af9) <sub>· 22 Dec 2026</sub>
 - [Your Cursor Plan Runs Out Mid-Month? 7 Ways to Make It Last.](https://medium.com/the-hotfix/your-cursor-plan-runs-out-mid-month-7-ways-to-make-it-last-df9d2e4b3170) <sub>· 21 Dec 2026</sub>
 - [I’m a Senior React Engineer, and This Is How I Know Your Code Was Written by AI](https://medium.com/the-hotfix/im-a-senior-react-engineer-and-this-is-how-i-know-your-code-was-written-by-ai-c9faa6a12538) <sub>· 20 Dec 2026</sub>
 - [The Claude Code Tricks Senior Developers Don’t Share With Juniors](https://medium.com/the-hotfix/the-claude-code-tricks-senior-developers-dont-share-with-juniors-3f97a6a74c40) <sub>· 18 Dec 2026</sub>
-- [Developers Are Losing Jobs to People Who Can’t Code](https://medium.com/the-hotfix/developers-are-losing-jobs-to-people-who-cant-code-8aff350c34a8) <sub>· 15 Dec 2026</sub>
 <!-- MEDIUM:END -->
 
 <sub>Pulled from my Medium feed a few times a day. No human was harmed in the updating of this list.</sub>
