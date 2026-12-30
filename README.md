@@ -62,11 +62,11 @@ I'm a quick learner who likes working across different domains and poking at new
 ## Fresh off the keyboard
 
 <!-- MEDIUM:START -->
+- [The AI Coding Tools I Quit in 2026, and the 3 I Can’t Live Without](https://medium.com/the-hotfix/the-ai-coding-tools-i-quit-in-2026-and-the-3-i-cant-live-without-b069c52dfc5a) <sub>· 30 Dec 2026</sub>
 - [I Wrote 300 Frontend Interview Questions. Here’s What Each Level Actually Gets Asked.](https://medium.com/@sanjeevanibhandari3/i-wrote-300-frontend-interview-questions-heres-what-each-level-actually-gets-asked-291a3cbd3e68) <sub>· 28 Dec 2026</sub>
 - [7 Side Incomes a Frontend Developer Can Start Before 2027](https://medium.com/the-hotfix/7-side-incomes-a-frontend-developer-can-start-before-2027-0becec79f0d3) <sub>· 26 Dec 2026</sub>
 - [Stop Learning React in 2027. Learn This Instead.](https://medium.com/the-hotfix/stop-learning-react-in-2027-learn-this-instead-3211d3d96ba8) <sub>· 24 Dec 2026</sub>
 - [10 FREE AI Tools for Developers Nobody Is Talking About. No Sign-Up, Just Open the Tab.](https://medium.com/the-hotfix/10-free-ai-tools-for-developers-nobody-is-talking-about-no-sign-up-just-open-the-tab-299b31829af9) <sub>· 22 Dec 2026</sub>
-- [Your Cursor Plan Runs Out Mid-Month? 7 Ways to Make It Last.](https://medium.com/the-hotfix/your-cursor-plan-runs-out-mid-month-7-ways-to-make-it-last-df9d2e4b3170) <sub>· 21 Dec 2026</sub>
 <!-- MEDIUM:END -->
 
 <sub>Pulled from my Medium feed a few times a day. No human was harmed in the updating of this list.</sub>
